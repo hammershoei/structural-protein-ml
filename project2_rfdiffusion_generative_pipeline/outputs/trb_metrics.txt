@@ -1,0 +1,5 @@
+[Metadata Extraction] Validating Run: ny_eso1_binder_0.trb
+Local Execution Target Device: CPU
+Total Wall Execution Time    : 51.92 minutes
+Mean Backbone Confidence (pLDDT): 0.90
+Peak Residue Confidence (Max)    : 1.00
